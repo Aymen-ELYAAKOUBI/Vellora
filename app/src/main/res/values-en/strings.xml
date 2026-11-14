@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AquaPulse</string>
+    <string name="tab_dashboard">Today</string>
+    <string name="tab_goals">Goals</string>
+    <string name="tab_tips">Tips</string>
+    <string name="tab_profile">Profile</string>
+    <string name="create_account">Create your account</string>
+    <string name="welcome_back">Welcome back</string>
+    <string name="local_account_note">Create a local account to track your hydration. Your data stays on this device.</string>
+    <string name="name">Full name</string>
+    <string name="email">Email address</string>
+    <string name="password">Password (at least 8 characters)</string>
+    <string name="choose_birth_date">Choose your date of birth</string>
+    <string name="birth_date_value">Date of birth: %1$s</string>
+    <string name="sign_in">Sign in</string>
+    <string name="have_account">Already have an account? Sign in</string>
+    <string name="need_account">Create an account</string>
+    <string name="name_required">Enter your name.</string>
+    <string name="invalid_email">Enter a valid email address.</string>
+    <string name="password_too_short">Your password must be at least 8 characters.</string>
+    <string name="birth_date_required">Choose your date of birth.</string>
+    <string name="must_be_adult">You must be at least 18 to create an account.</string>
+    <string name="sign_in_failed">Incorrect email or password.</string>
+    <string name="onboarding_page">Step %1$d of %2$d</string>
+    <string name="next">Next</string>
+    <string name="get_started">Get started</string>
+    <string name="skip">Skip</string>
+    <string name="dashboard_greeting">Hello, %1$s</string>
+    <string name="today_label">Today · %1$s</string>
+    <string name="consumed_today">Today’s intake</string>
+    <string name="amount_liters">%1$s L</string>
+    <string name="daily_goal_value">Daily goal: %1$s L</string>
+    <string name="progress_percent">%1$d%% of your goal reached</string>
+    <string name="weekly_chart_title">This week</string>
+    <string name="weekly_chart_subtitle">Your daily water intake</string>
+    <string name="chart_water">Water (ml)</string>
+    <string name="add_water">Log water</string>
+    <string name="amount_milliliters">%1$d ml</string>
+    <string name="custom_amount">Custom amount</string>
+    <string name="amount_hint_ml">Amount in ml</string>
+    <string name="today_history">Recent drinks</string>
+    <string name="no_water_yet">No water logged today yet.</string>
+    <string name="water_entry">%1$s · %2$d ml</string>
+    <string name="water_saved">Water intake saved.</string>
+    <string name="invalid_amount">Enter an amount between 1 and 3,000 ml.</string>
+    <string name="goals_intro">Choose a realistic daily target and track your progress over time.</string>
+    <string name="current_goal">Current goal</string>
+    <string name="goal_liters">%1$s L per day</string>
+    <string name="set_daily_goal">Set a daily goal</string>
+    <string name="goal_input_hint">Goal in milliliters (250–10,000)</string>
+    <string name="save_goal">Save goal</string>
+    <string name="invalid_goal">Enter a goal between 250 and 10,000 ml.</string>
+    <string name="goal_saved">Goal updated.</string>
+    <string name="goal_history">Goal history</string>
+    <string name="no_goal_history">No goals saved yet.</string>
+    <string name="goal_history_entry">%1$s · %2$s L · %3$s</string>
+    <string name="goal_reached">Goal reached</string>
+    <string name="goal_not_reached">In progress</string>
+    <string name="tips_intro">Small, consistent habits can help you remember to drink. Listen to your body and adapt to your needs.</string>
+    <string name="share_tip">Share this tip</string>
+    <string name="read_more">Learn more</string>
+    <string name="reminders">Hydration reminders</string>
+    <string name="reminders_description">Get a reminder about every two hours. You can turn reminders off at any time.</string>
+    <string name="notification_permission_needed">Allow notifications to turn on reminders.</string>
+    <string name="reminders_enabled">Reminders enabled.</string>
+    <string name="reminders_disabled">Reminders disabled.</string>
+    <string name="local_data_note">Your profile and history are stored locally on this device. No online account is created.</string>
+    <string name="sign_out">Sign out</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="reminder_channel_name">Hydration reminders</string>
+    <string name="reminder_title">Time for a hydration break?</string>
+    <string name="reminder_message">Have a glass of water if you feel you need one.</string>
+    <string name="article_url" translatable="false">https://www.cdc.gov/healthy-weight-growth/water-healthy-drinks/index.html</string>
+    <string-array name="onboarding_titles">
+        <item>One small habit, every day</item>
+        <item>Find your rhythm</item>
+        <item>Reminders on your schedule</item>
+    </string-array>
+    <string-array name="onboarding_descriptions">
+        <item>Log your glasses of water and keep a clear view of your day.</item>
+        <item>Set a daily goal and check your weekly hydration trends.</item>
+        <item>Turn on gentle reminders to help build a steady routine.</item>
+    </string-array>
+    <string-array name="hydration_tip_titles">
+        <item>Keep water within reach</item>
+        <item>Pair water with a routine</item>
+        <item>Adapt to your day</item>
+        <item>Listen to your body</item>
+    </string-array>
+    <string-array name="hydration_tip_descriptions">
+        <item>A visible water bottle can help you remember to drink throughout the day.</item>
+        <item>Try having a glass of water with a meal or a regular break.</item>
+        <item>Heat and physical activity can affect your needs. Remember to drink regularly.</item>
+        <item>Needs differ from person to person. Ask a healthcare professional for advice when needed.</item>
+    </string-array>
+</resources>

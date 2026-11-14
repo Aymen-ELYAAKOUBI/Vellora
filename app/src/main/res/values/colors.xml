@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_blue">#4A9EE2</color>
+    <color name="brand_blue_dark">#287AB8</color>
+    <color name="brand_green">#75C942</color>
+    <color name="surface_tint">#F3F9FC</color>
+    <color name="card_stroke">#E5EFF5</color>
+    <color name="ink">#17324D</color>
+    <color name="muted_ink">#71869A</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+</resources>

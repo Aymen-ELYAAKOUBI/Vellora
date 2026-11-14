@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AquaPulse</string>
+    <string name="tab_dashboard">Tableau</string>
+    <string name="tab_goals">Objectifs</string>
+    <string name="tab_tips">Conseils</string>
+    <string name="tab_profile">Compte</string>
+    <string name="create_account">Créer mon compte</string>
+    <string name="welcome_back">Bon retour</string>
+    <string name="local_account_note">Créez un compte local pour suivre votre hydratation. Vos données restent sur cet appareil.</string>
+    <string name="name">Nom complet</string>
+    <string name="email">Adresse e-mail</string>
+    <string name="password">Mot de passe (8 caractères minimum)</string>
+    <string name="choose_birth_date">Choisir ma date de naissance</string>
+    <string name="birth_date_value">Date de naissance : %1$s</string>
+    <string name="sign_in">Se connecter</string>
+    <string name="have_account">Déjà un compte ? Se connecter</string>
+    <string name="need_account">Créer un compte</string>
+    <string name="name_required">Saisissez votre nom.</string>
+    <string name="invalid_email">Saisissez une adresse e-mail valide.</string>
+    <string name="password_too_short">Le mot de passe doit contenir au moins 8 caractères.</string>
+    <string name="birth_date_required">Choisissez votre date de naissance.</string>
+    <string name="must_be_adult">Vous devez avoir au moins 18 ans pour créer un compte.</string>
+    <string name="sign_in_failed">E-mail ou mot de passe incorrect.</string>
+    <string name="onboarding_page">Étape %1$d sur %2$d</string>
+    <string name="next">Suivant</string>
+    <string name="get_started">C’est parti</string>
+    <string name="skip">Passer</string>
+    <string name="dashboard_greeting">Bonjour, %1$s</string>
+    <string name="today_label">Aujourd’hui · %1$s</string>
+    <string name="consumed_today">Consommation du jour</string>
+    <string name="amount_liters">%1$s L</string>
+    <string name="daily_goal_value">Objectif quotidien : %1$s L</string>
+    <string name="progress_percent">%1$d%% de l’objectif atteint</string>
+    <string name="weekly_chart_title">Cette semaine</string>
+    <string name="weekly_chart_subtitle">Votre consommation d’eau quotidienne</string>
+    <string name="chart_water">Eau (ml)</string>
+    <string name="add_water">Ajouter de l’eau</string>
+    <string name="amount_milliliters">%1$d ml</string>
+    <string name="custom_amount">Autre quantité</string>
+    <string name="amount_hint_ml">Quantité en ml</string>
+    <string name="today_history">Dernières consommations</string>
+    <string name="no_water_yet">Aucune consommation enregistrée aujourd’hui.</string>
+    <string name="water_entry">%1$s · %2$d ml</string>
+    <string name="water_saved">Consommation enregistrée.</string>
+    <string name="invalid_amount">Saisissez une quantité entre 1 et 3 000 ml.</string>
+    <string name="goals_intro">Choisissez un objectif quotidien réaliste et suivez votre progression au fil du temps.</string>
+    <string name="current_goal">Objectif actuel</string>
+    <string name="goal_liters">%1$s L par jour</string>
+    <string name="set_daily_goal">Définir un objectif quotidien</string>
+    <string name="goal_input_hint">Objectif en millilitres (250–10 000)</string>
+    <string name="save_goal">Enregistrer l’objectif</string>
+    <string name="invalid_goal">Saisissez un objectif entre 250 et 10 000 ml.</string>
+    <string name="goal_saved">Objectif mis à jour.</string>
+    <string name="goal_history">Historique des objectifs</string>
+    <string name="no_goal_history">Aucun objectif enregistré.</string>
+    <string name="goal_history_entry">%1$s · %2$s L · %3$s</string>
+    <string name="goal_reached">Objectif atteint</string>
+    <string name="goal_not_reached">En cours</string>
+    <string name="tips_intro">De petites habitudes régulières peuvent vous aider à mieux penser à boire. Écoutez votre corps et adaptez-vous à votre situation.</string>
+    <string name="share_tip">Partager ce conseil</string>
+    <string name="read_more">En savoir plus</string>
+    <string name="reminders">Rappels d’hydratation</string>
+    <string name="reminders_description">Recevez un rappel environ toutes les deux heures. Vous pouvez les désactiver à tout moment.</string>
+    <string name="notification_permission_needed">Autorisez les notifications pour activer les rappels.</string>
+    <string name="reminders_enabled">Rappels activés.</string>
+    <string name="reminders_disabled">Rappels désactivés.</string>
+    <string name="local_data_note">Votre profil et votre historique sont stockés localement sur cet appareil. Aucun compte en ligne n’est créé.</string>
+    <string name="sign_out">Se déconnecter</string>
+    <string name="cancel">Annuler</string>
+    <string name="save">Enregistrer</string>
+    <string name="reminder_channel_name">Rappels d’hydratation</string>
+    <string name="reminder_title">Une pause hydratation ?</string>
+    <string name="reminder_message">Pensez à boire un verre d’eau si vous en ressentez le besoin.</string>
+    <string name="article_url" translatable="false">https://www.cdc.gov/healthy-weight-growth/water-healthy-drinks/index.html</string>
+
+    <string-array name="onboarding_titles">
+        <item>Un petit geste, chaque jour</item>
+        <item>Suivez votre rythme</item>
+        <item>Des rappels à votre rythme</item>
+    </string-array>
+    <string-array name="onboarding_descriptions">
+        <item>Enregistrez facilement vos verres d’eau et gardez une vue claire sur votre journée.</item>
+        <item>Fixez un objectif quotidien et consultez vos tendances sur la semaine.</item>
+        <item>Activez des rappels espacés pour vous aider à garder une routine régulière.</item>
+    </string-array>
+    <string-array name="hydration_tip_titles">
+        <item>Gardez de l’eau à portée de main</item>
+        <item>Associez l’eau à vos habitudes</item>
+        <item>Adaptez-vous à votre journée</item>
+        <item>Écoutez votre corps</item>
+    </string-array>
+    <string-array name="hydration_tip_descriptions">
+        <item>Une bouteille visible peut vous aider à penser à boire au cours de la journée.</item>
+        <item>Essayez de boire un verre d’eau avec un repas ou une pause que vous faites déjà.</item>
+        <item>La chaleur et l’activité physique peuvent modifier vos besoins. Pensez à boire régulièrement.</item>
+        <item>Les besoins varient selon les personnes. Demandez conseil à un professionnel de santé si nécessaire.</item>
+    </string-array>
+</resources>

@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AquaPulse</string>
+    <string name="tab_dashboard">اليوم</string>
+    <string name="tab_goals">الأهداف</string>
+    <string name="tab_tips">نصائح</string>
+    <string name="tab_profile">حسابي</string>
+    <string name="create_account">إنشاء حساب</string>
+    <string name="welcome_back">مرحبًا بعودتك</string>
+    <string name="local_account_note">أنشئ حسابًا محليًا لمتابعة شرب الماء. تبقى بياناتك على هذا الجهاز.</string>
+    <string name="name">الاسم الكامل</string>
+    <string name="email">البريد الإلكتروني</string>
+    <string name="password">كلمة المرور (٨ أحرف على الأقل)</string>
+    <string name="choose_birth_date">اختر تاريخ ميلادك</string>
+    <string name="birth_date_value">تاريخ الميلاد: %1$s</string>
+    <string name="sign_in">تسجيل الدخول</string>
+    <string name="have_account">لديك حساب؟ سجّل الدخول</string>
+    <string name="need_account">إنشاء حساب</string>
+    <string name="name_required">أدخل اسمك.</string>
+    <string name="invalid_email">أدخل بريدًا إلكترونيًا صالحًا.</string>
+    <string name="password_too_short">يجب ألا تقل كلمة المرور عن ٨ أحرف.</string>
+    <string name="birth_date_required">اختر تاريخ ميلادك.</string>
+    <string name="must_be_adult">يجب أن يكون عمرك ١٨ عامًا على الأقل لإنشاء حساب.</string>
+    <string name="sign_in_failed">البريد الإلكتروني أو كلمة المرور غير صحيحة.</string>
+    <string name="onboarding_page">الخطوة %1$d من %2$d</string>
+    <string name="next">التالي</string>
+    <string name="get_started">ابدأ الآن</string>
+    <string name="skip">تخطي</string>
+    <string name="dashboard_greeting">مرحبًا، %1$s</string>
+    <string name="today_label">اليوم · %1$s</string>
+    <string name="consumed_today">استهلاك اليوم</string>
+    <string name="amount_liters">%1$s لتر</string>
+    <string name="daily_goal_value">الهدف اليومي: %1$s لتر</string>
+    <string name="progress_percent">تم تحقيق %1$d%% من هدفك</string>
+    <string name="weekly_chart_title">هذا الأسبوع</string>
+    <string name="weekly_chart_subtitle">استهلاك الماء اليومي</string>
+    <string name="chart_water">الماء (مل)</string>
+    <string name="add_water">تسجيل شرب الماء</string>
+    <string name="amount_milliliters">%1$d مل</string>
+    <string name="custom_amount">كمية أخرى</string>
+    <string name="amount_hint_ml">الكمية بالملليلتر</string>
+    <string name="today_history">آخر مرات الشرب</string>
+    <string name="no_water_yet">لم يتم تسجيل شرب الماء اليوم.</string>
+    <string name="water_entry">%1$s · %2$d مل</string>
+    <string name="water_saved">تم حفظ كمية الماء.</string>
+    <string name="invalid_amount">أدخل كمية بين ١ و٣٠٠٠ مل.</string>
+    <string name="goals_intro">اختر هدفًا يوميًا مناسبًا وتابع تقدمك بمرور الوقت.</string>
+    <string name="current_goal">الهدف الحالي</string>
+    <string name="goal_liters">%1$s لتر يوميًا</string>
+    <string name="set_daily_goal">تحديد هدف يومي</string>
+    <string name="goal_input_hint">الهدف بالملليلتر (٢٥٠–١٠٬٠٠٠)</string>
+    <string name="save_goal">حفظ الهدف</string>
+    <string name="invalid_goal">أدخل هدفًا بين ٢٥٠ و١٠٬٠٠٠ مل.</string>
+    <string name="goal_saved">تم تحديث الهدف.</string>
+    <string name="goal_history">سجل الأهداف</string>
+    <string name="no_goal_history">لا توجد أهداف محفوظة بعد.</string>
+    <string name="goal_history_entry">%1$s · %2$s لتر · %3$s</string>
+    <string name="goal_reached">تم تحقيق الهدف</string>
+    <string name="goal_not_reached">قيد التقدم</string>
+    <string name="tips_intro">قد تساعدك العادات الصغيرة المنتظمة على تذكر شرب الماء. استمع إلى جسمك واحتياجاتك.</string>
+    <string name="share_tip">مشاركة النصيحة</string>
+    <string name="read_more">معرفة المزيد</string>
+    <string name="reminders">تذكيرات شرب الماء</string>
+    <string name="reminders_description">احصل على تذكير كل ساعتين تقريبًا. يمكنك إيقاف التذكيرات في أي وقت.</string>
+    <string name="notification_permission_needed">اسمح بالإشعارات لتفعيل التذكيرات.</string>
+    <string name="reminders_enabled">تم تفعيل التذكيرات.</string>
+    <string name="reminders_disabled">تم إيقاف التذكيرات.</string>
+    <string name="local_data_note">يُحفظ ملفك وسجلك على هذا الجهاز فقط. لا يتم إنشاء حساب عبر الإنترنت.</string>
+    <string name="sign_out">تسجيل الخروج</string>
+    <string name="cancel">إلغاء</string>
+    <string name="save">حفظ</string>
+    <string name="reminder_channel_name">تذكيرات شرب الماء</string>
+    <string name="reminder_title">حان وقت استراحة لشرب الماء؟</string>
+    <string name="reminder_message">اشرب كوبًا من الماء إذا شعرت بالحاجة إلى ذلك.</string>
+    <string name="article_url" translatable="false">https://www.cdc.gov/healthy-weight-growth/water-healthy-drinks/index.html</string>
+    <string-array name="onboarding_titles">
+        <item>عادة صغيرة كل يوم</item>
+        <item>تابع إيقاعك</item>
+        <item>تذكيرات تناسب يومك</item>
+    </string-array>
+    <string-array name="onboarding_descriptions">
+        <item>سجّل أكواب الماء بسهولة وتابع يومك بوضوح.</item>
+        <item>حدّد هدفًا يوميًا واطّلع على اتجاهاتك الأسبوعية.</item>
+        <item>فعّل تذكيرات متباعدة لمساعدتك على بناء روتين منتظم.</item>
+    </string-array>
+    <string-array name="hydration_tip_titles">
+        <item>احتفظ بالماء بالقرب منك</item>
+        <item>اربط شرب الماء بعاداتك</item>
+        <item>تكيّف مع يومك</item>
+        <item>استمع إلى جسمك</item>
+    </string-array>
+    <string-array name="hydration_tip_descriptions">
+        <item>قد تساعدك زجاجة ماء ظاهرة على تذكر الشرب خلال اليوم.</item>
+        <item>جرّب شرب كوب ماء مع وجبة أو استراحة معتادة.</item>
+        <item>قد تؤثر الحرارة والنشاط البدني في احتياجاتك. تذكر الشرب بانتظام.</item>
+        <item>تختلف الاحتياجات من شخص لآخر. استشر مختصًا صحيًا عند الحاجة.</item>
+    </string-array>
+</resources>
