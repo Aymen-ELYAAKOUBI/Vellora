@@ -4,7 +4,7 @@ AquaPulse is an offline-first Android hydration tracker built for the OFPPT Andr
 
 ## Features
 
-- Three-step introduction and local account registration/sign-in. Registration validates an adult date of birth and stores a salted password hash on the device; there is no server or online authentication.
+- Three-step introduction and local account registration/sign-in. Registration validates an adult date of birth and stores a salted password hash on the device; sign-in persists across app launches until the user signs out. There is no server or online authentication.
 - Daily hydration log with quick-add and custom amounts, a weekly bar chart, and goal progress/history.
 - Optional WorkManager reminders, scheduled approximately every two hours and gated by notification permission.
 - Hydration tips with Android share and a link to public health information.

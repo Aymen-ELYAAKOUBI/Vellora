@@ -101,10 +101,10 @@ class MainActivity : AppCompatActivity() {
             runOnUiThread {
                 profile = savedProfile
                 val preferences = getSharedPreferences(PREFERENCES_NAME, MODE_PRIVATE)
-                if (!preferences.getBoolean(KEY_ONBOARDING_COMPLETE, false)) {
-                    showOnboardingPage()
-                } else {
-                    showAuth(signUp = savedProfile == null)
+                when {
+                    !preferences.getBoolean(KEY_ONBOARDING_COMPLETE, false) -> showOnboardingPage()
+                    savedProfile != null && preferences.getBoolean(KEY_SESSION_ACTIVE, false) -> openMainApp()
+                    else -> showAuth(signUp = savedProfile == null)
                 }
             }
         }
@@ -279,6 +279,9 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun openMainApp() {
+        getSharedPreferences(PREFERENCES_NAME, MODE_PRIVATE).edit {
+            putBoolean(KEY_SESSION_ACTIVE, true)
+        }
         bottomNavigation.visibility = View.VISIBLE
         val alreadyOnDashboard = bottomNavigation.selectedItemId == R.id.nav_dashboard
         bottomNavigation.selectedItemId = R.id.nav_dashboard
@@ -558,6 +561,9 @@ class MainActivity : AppCompatActivity() {
                 addCard(column, goalCard)
                 addView(column, textView(getString(R.string.local_data_note), 13f, color = mutedColor()), bottom = 16)
                 addView(column, secondaryButton(getString(R.string.sign_out)) {
+                    getSharedPreferences(PREFERENCES_NAME, MODE_PRIVATE).edit {
+                        putBoolean(KEY_SESSION_ACTIVE, false)
+                    }
                     profile = null
                     showAuth(signUp = false)
                 })
@@ -849,6 +855,7 @@ class MainActivity : AppCompatActivity() {
     companion object {
         private const val PREFERENCES_NAME = "aquapulse_preferences"
         private const val KEY_ONBOARDING_COMPLETE = "onboarding_complete"
+        private const val KEY_SESSION_ACTIVE = "session_active"
         private const val DEFAULT_GOAL_ML = 2_000
         private const val MIN_GOAL_ML = 250
         private const val MAX_GOAL_ML = 10_000
