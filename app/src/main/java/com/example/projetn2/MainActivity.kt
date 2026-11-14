@@ -102,8 +102,8 @@ class MainActivity : AppCompatActivity() {
                 profile = savedProfile
                 val preferences = getSharedPreferences(PREFERENCES_NAME, MODE_PRIVATE)
                 when {
+                    savedProfile != null && preferences.getBoolean(KEY_SESSION_ACTIVE, true) -> openMainApp()
                     !preferences.getBoolean(KEY_ONBOARDING_COMPLETE, false) -> showOnboardingPage()
-                    savedProfile != null && preferences.getBoolean(KEY_SESSION_ACTIVE, false) -> openMainApp()
                     else -> showAuth(signUp = savedProfile == null)
                 }
             }
