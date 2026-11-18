@@ -1,5 +1,5 @@
 <resources>
-    <style name="Theme.ProjetN2" parent="Base.Theme.ProjetN2">
+    <style name="Theme.Vellora" parent="Base.Theme.Vellora">
         <item name="android:windowSplashScreenBackground">@color/surface_tint</item>
         <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_water_drop</item>
     </style>

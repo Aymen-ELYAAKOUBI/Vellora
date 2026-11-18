@@ -1,5 +1,5 @@
 <resources>
-    <style name="Base.Theme.ProjetN2" parent="Theme.Material3.Light.NoActionBar">
+    <style name="Base.Theme.Vellora" parent="Theme.Material3.Light.NoActionBar">
         <item name="colorPrimary">@color/brand_blue</item>
         <item name="colorOnPrimary">@color/white</item>
         <item name="colorSecondary">@color/brand_green</item>
@@ -12,5 +12,10 @@
         <item name="android:windowBackground">@color/surface_tint</item>
     </style>
 
-    <style name="Theme.ProjetN2" parent="Base.Theme.ProjetN2" />
+    <style name="Theme.Vellora" parent="Base.Theme.Vellora" />
+
+    <!-- Splash screen: gradient background + no action bar -->
+    <style name="Theme.Vellora.Splash" parent="Base.Theme.Vellora">
+        <item name="android:windowBackground">@drawable/bg_splash_gradient</item>
+    </style>
 </resources>

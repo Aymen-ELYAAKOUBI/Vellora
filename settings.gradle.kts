@@ -23,5 +23,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Projet N° 2"
+rootProject.name = "Vellora"
 include(":app")

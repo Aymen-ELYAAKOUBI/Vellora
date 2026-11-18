@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">AquaPulse</string>
-    <string name="tab_dashboard">Today</string>
+    <string name="app_name">Vellora</string>
+    <string name="tab_dashboard">Home</string>
     <string name="tab_goals">Goals</string>
-    <string name="tab_tips">Tips</string>
+    <string name="tab_tips">AI</string>
     <string name="tab_profile">Profile</string>
     <string name="create_account">Create your account</string>
     <string name="welcome_back">Welcome back</string>
@@ -11,6 +11,7 @@
     <string name="name">Full name</string>
     <string name="email">Email address</string>
     <string name="password">Password (at least 8 characters)</string>
+    <string name="password_hint">Password</string>
     <string name="choose_birth_date">Choose your date of birth</string>
     <string name="birth_date_value">Date of birth: %1$s</string>
     <string name="sign_in">Sign in</string>
@@ -58,8 +59,19 @@
     <string name="goal_reached">Goal reached</string>
     <string name="goal_not_reached">In progress</string>
     <string name="tips_intro">Small, consistent habits can help you remember to drink. Listen to your body and adapt to your needs.</string>
+    <string name="gemini_advisor_title">Gemini Hydration AI</string>
+    <string name="gemini_advisor_desc">Your personal intelligent hydration advisor</string>
+    <string name="gemini_input_hint">Ask Gemini about hydration…</string>
+    <string name="gemini_ask_button">Send</string>
+    <string name="gemini_badge_online">Online · AI Active</string>
+    <string name="gemini_quick_suggestions">Quick suggestions</string>
+    <string name="gemini_default_response">Hello! I am your Gemini hydration assistant. I\'m here to help you optimize your daily water intake, stay hydrated during workouts or hot weather, and answer any questions about wellness.</string>
+    <string name="gemini_quick_prompt_1">Workout tip 🏃‍♂️</string>
+    <string name="gemini_quick_prompt_2">Hot weather ☀️</string>
+    <string name="gemini_quick_prompt_3">At the desk 💻</string>
     <string name="share_tip">Share this tip</string>
     <string name="read_more">Learn more</string>
+    <string name="read_more_tip">Read article</string>
     <string name="reminders">Hydration reminders</string>
     <string name="reminders_description">Get a reminder about every two hours. You can turn reminders off at any time.</string>
     <string name="notification_permission_needed">Allow notifications to turn on reminders.</string>
@@ -67,12 +79,45 @@
     <string name="reminders_disabled">Reminders disabled.</string>
     <string name="local_data_note">Your profile and history are stored locally on this device. No online account is created.</string>
     <string name="sign_out">Sign out</string>
+    <string name="sign_out_message">You can sign in again afterwards. Your data stays saved on this device.</string>
     <string name="cancel">Cancel</string>
     <string name="save">Save</string>
     <string name="reminder_channel_name">Hydration reminders</string>
     <string name="reminder_title">Time for a hydration break?</string>
     <string name="reminder_message">Have a glass of water if you feel you need one.</string>
     <string name="article_url" translatable="false">https://www.cdc.gov/healthy-weight-growth/water-healthy-drinks/index.html</string>
+    <string-array name="hydration_tip_urls" translatable="false">
+        <item>https://www.cdc.gov/healthy-weight-growth/water-healthy-drinks/index.html</item>
+        <item>https://www.healthline.com/nutrition/how-much-water-should-you-drink-per-day</item>
+        <item>https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/water/art-20044256</item>
+        <item>https://www.who.int/news-room/fact-sheets/detail/drinking-water</item>
+    </string-array>
+    <string name="switch_account">Switch account</string>
+    <string name="email_already_registered">This email address is already associated with an account.</string>
+    <string name="no_saved_accounts">No accounts are saved on this device.</string>
+    <string name="settings">Settings</string>
+    <string name="back_to_profile">Back</string>
+    <string name="appearance">Appearance</string>
+    <string name="theme_setting">Theme: %1$s</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_system">System</string>
+    <string name="language">Language</string>
+    <string name="language_setting">Language: %1$s</string>
+    <string name="language_french">French</string>
+    <string name="language_english">English</string>
+    <string name="language_arabic">Arabic</string>
+    <string name="country">Country</string>
+    <string name="country_setting">Country: %1$s</string>
+    <string name="loading">Updating your hydration…</string>
+    <string name="change_profile_photo">Change profile photo</string>
+    <string name="settings_goal_action">Edit my goal</string>
+    <string name="photo_access_error">Could not save access to this photo.</string>
+    <string-array name="country_names">
+        <item>France</item>
+        <item>United States</item>
+        <item>Egypt</item>
+    </string-array>
     <string-array name="onboarding_titles">
         <item>One small habit, every day</item>
         <item>Find your rhythm</item>

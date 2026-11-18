@@ -10,7 +10,7 @@
         android:title="@string/tab_goals" />
     <item
         android:id="@+id/nav_tips"
-        android:icon="@drawable/ic_nav_tips"
+        android:icon="@drawable/ic_gemini"
         android:title="@string/tab_tips" />
     <item
         android:id="@+id/nav_profile"

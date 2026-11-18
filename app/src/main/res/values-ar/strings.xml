@@ -1,16 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">AquaPulse</string>
-    <string name="tab_dashboard">اليوم</string>
+    <string name="app_name">Vellora</string>
+    <string name="tab_dashboard">Home</string>
     <string name="tab_goals">الأهداف</string>
-    <string name="tab_tips">نصائح</string>
-    <string name="tab_profile">حسابي</string>
+    <string name="tab_tips">AI</string>
+    <string name="tab_profile">Profile</string>
     <string name="create_account">إنشاء حساب</string>
     <string name="welcome_back">مرحبًا بعودتك</string>
     <string name="local_account_note">أنشئ حسابًا محليًا لمتابعة شرب الماء. تبقى بياناتك على هذا الجهاز.</string>
     <string name="name">الاسم الكامل</string>
     <string name="email">البريد الإلكتروني</string>
-    <string name="password">كلمة المرور (٨ أحرف على الأقل)</string>
+    <string name="password">كلمة المرور (8 أحرف على الأقل)</string>
+    <string name="password_hint">كلمة المرور</string>
     <string name="choose_birth_date">اختر تاريخ ميلادك</string>
     <string name="birth_date_value">تاريخ الميلاد: %1$s</string>
     <string name="sign_in">تسجيل الدخول</string>
@@ -18,9 +19,9 @@
     <string name="need_account">إنشاء حساب</string>
     <string name="name_required">أدخل اسمك.</string>
     <string name="invalid_email">أدخل بريدًا إلكترونيًا صالحًا.</string>
-    <string name="password_too_short">يجب ألا تقل كلمة المرور عن ٨ أحرف.</string>
+    <string name="password_too_short">يجب ألا تقل كلمة المرور عن 8 أحرف.</string>
     <string name="birth_date_required">اختر تاريخ ميلادك.</string>
-    <string name="must_be_adult">يجب أن يكون عمرك ١٨ عامًا على الأقل لإنشاء حساب.</string>
+    <string name="must_be_adult">يجب أن يكون عمرك 18 عامًا على الأقل لإنشاء حساب.</string>
     <string name="sign_in_failed">البريد الإلكتروني أو كلمة المرور غير صحيحة.</string>
     <string name="onboarding_page">الخطوة %1$d من %2$d</string>
     <string name="next">التالي</string>
@@ -43,14 +44,14 @@
     <string name="no_water_yet">لم يتم تسجيل شرب الماء اليوم.</string>
     <string name="water_entry">%1$s · %2$d مل</string>
     <string name="water_saved">تم حفظ كمية الماء.</string>
-    <string name="invalid_amount">أدخل كمية بين ١ و٣٠٠٠ مل.</string>
+    <string name="invalid_amount">أدخل كمية بين 1 و 3000 مل.</string>
     <string name="goals_intro">اختر هدفًا يوميًا مناسبًا وتابع تقدمك بمرور الوقت.</string>
     <string name="current_goal">الهدف الحالي</string>
     <string name="goal_liters">%1$s لتر يوميًا</string>
     <string name="set_daily_goal">تحديد هدف يومي</string>
-    <string name="goal_input_hint">الهدف بالملليلتر (٢٥٠–١٠٬٠٠٠)</string>
+    <string name="goal_input_hint">الهدف بالملليلتر (250–10000)</string>
     <string name="save_goal">حفظ الهدف</string>
-    <string name="invalid_goal">أدخل هدفًا بين ٢٥٠ و١٠٬٠٠٠ مل.</string>
+    <string name="invalid_goal">أدخل هدفًا بين 250 و 10000 مل.</string>
     <string name="goal_saved">تم تحديث الهدف.</string>
     <string name="goal_history">سجل الأهداف</string>
     <string name="no_goal_history">لا توجد أهداف محفوظة بعد.</string>
@@ -58,8 +59,19 @@
     <string name="goal_reached">تم تحقيق الهدف</string>
     <string name="goal_not_reached">قيد التقدم</string>
     <string name="tips_intro">قد تساعدك العادات الصغيرة المنتظمة على تذكر شرب الماء. استمع إلى جسمك واحتياجاتك.</string>
+    <string name="gemini_advisor_title">Gemini للترطيب والذكاء الاصطناعي</string>
+    <string name="gemini_advisor_desc">مساعدك الشخصي الذكي لمتابعة الترطيب والصحة</string>
+    <string name="gemini_input_hint">اسأل Gemini أي سؤال عن الترطيب…</string>
+    <string name="gemini_ask_button">إرسال</string>
+    <string name="gemini_badge_online">متصل · الذكاء الاصطناعي متاح</string>
+    <string name="gemini_quick_suggestions">اقتراحات سريعة</string>
+    <string name="gemini_default_response">مرحبًا بك! أنا مساعدك الذكي Gemini للترطيب. يسعدني مساعدتك في حساب احتياجك اليومي من الماء، تنظيم أوقات الشرب، ونصائح الترطيب أثناء التمارين والعمل.</string>
+    <string name="gemini_quick_prompt_1">تمارين رياضية 🏃‍♂️</string>
+    <string name="gemini_quick_prompt_2">طقس حار ☀️</string>
+    <string name="gemini_quick_prompt_3">عمل مكتبي 💻</string>
     <string name="share_tip">مشاركة النصيحة</string>
     <string name="read_more">معرفة المزيد</string>
+    <string name="read_more_tip">اقرأ المقال</string>
     <string name="reminders">تذكيرات شرب الماء</string>
     <string name="reminders_description">احصل على تذكير كل ساعتين تقريبًا. يمكنك إيقاف التذكيرات في أي وقت.</string>
     <string name="notification_permission_needed">اسمح بالإشعارات لتفعيل التذكيرات.</string>
@@ -67,12 +79,45 @@
     <string name="reminders_disabled">تم إيقاف التذكيرات.</string>
     <string name="local_data_note">يُحفظ ملفك وسجلك على هذا الجهاز فقط. لا يتم إنشاء حساب عبر الإنترنت.</string>
     <string name="sign_out">تسجيل الخروج</string>
+    <string name="sign_out_message">يمكنك تسجيل الدخول مرة أخرى لاحقًا. تبقى بياناتك محفوظة على هذا الجهاز.</string>
     <string name="cancel">إلغاء</string>
     <string name="save">حفظ</string>
     <string name="reminder_channel_name">تذكيرات شرب الماء</string>
     <string name="reminder_title">حان وقت استراحة لشرب الماء؟</string>
     <string name="reminder_message">اشرب كوبًا من الماء إذا شعرت بالحاجة إلى ذلك.</string>
     <string name="article_url" translatable="false">https://www.cdc.gov/healthy-weight-growth/water-healthy-drinks/index.html</string>
+    <string-array name="hydration_tip_urls" translatable="false">
+        <item>https://www.cdc.gov/healthy-weight-growth/water-healthy-drinks/index.html</item>
+        <item>https://www.healthline.com/nutrition/how-much-water-should-you-drink-per-day</item>
+        <item>https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/water/art-20044256</item>
+        <item>https://www.who.int/news-room/fact-sheets/detail/drinking-water</item>
+    </string-array>
+    <string name="switch_account">تبديل الحساب</string>
+    <string name="email_already_registered">هذا البريد الإلكتروني مرتبط بحساب بالفعل.</string>
+    <string name="no_saved_accounts">لا توجد حسابات محفوظة على هذا الجهاز.</string>
+    <string name="settings">الإعدادات</string>
+    <string name="back_to_profile">رجوع</string>
+    <string name="appearance">المظهر</string>
+    <string name="theme_setting">السمة: %1$s</string>
+    <string name="theme_light">فاتح</string>
+    <string name="theme_dark">داكن</string>
+    <string name="theme_system">إعداد النظام</string>
+    <string name="language">اللغة</string>
+    <string name="language_setting">اللغة: %1$s</string>
+    <string name="language_french">الفرنسية</string>
+    <string name="language_english">الإنجليزية</string>
+    <string name="language_arabic">العربية</string>
+    <string name="country">البلد</string>
+    <string name="country_setting">البلد: %1$s</string>
+    <string name="loading">جارٍ التحميل…</string>
+    <string name="change_profile_photo">تغيير صورة الملف الشخصي</string>
+    <string name="settings_goal_action">تعديل هدفي</string>
+    <string name="photo_access_error">تعذر حفظ الوصول إلى هذه الصورة.</string>
+    <string-array name="country_names">
+        <item>فرنسا</item>
+        <item>الولايات المتحدة</item>
+        <item>مصر</item>
+    </string-array>
     <string-array name="onboarding_titles">
         <item>عادة صغيرة كل يوم</item>
         <item>تابع إيقاعك</item>

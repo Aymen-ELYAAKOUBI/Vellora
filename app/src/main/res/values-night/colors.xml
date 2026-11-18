@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_blue">#78B4FF</color>
+    <color name="brand_blue_dark">#143B68</color>
+    <color name="brand_blue_light">#19344D</color>
+    <color name="brand_green">#6FCF83</color>
+    <color name="surface_tint">#101418</color>
+    <color name="card_stroke">#35414B</color>
+    <color name="ink">#E8EDF2</color>
+    <color name="muted_ink">#A5B0BA</color>
+    <color name="hero_text">#D3E8FF</color>
+    <color name="hero_track">#4B6F91</color>
+    <color name="logo_badge">#19344D</color>
+    <color name="dot_inactive">#59636D</color>
+    <color name="chart_grid">#35414B</color>
+    <color name="white">#1C2329</color>
+    <color name="black">#FFFFFFFF</color>
+    <color name="login_gradient_start">#143B68</color>
+    <color name="login_gradient_end">#101418</color>
+    <color name="splash_gradient_start">#143B68</color>
+    <color name="splash_gradient_end">#101418</color>
+    <color name="chart_green">#6FCF83</color>
+    <color name="error_red">#FF897D</color>
+    <color name="success_green">#81C995</color>
+</resources>

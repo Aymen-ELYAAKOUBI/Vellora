@@ -4,13 +4,13 @@ plugins {
 }
 
 android {
-    namespace = "com.example.projetn2"
+    namespace = "com.example.vellora"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "com.example.projetn2"
+        applicationId = "com.example.vellora"
         minSdk = 29
         targetSdk = 37
         versionCode = 1
@@ -42,6 +42,7 @@ dependencies {
     implementation(libs.androidx.room.runtime)
     implementation(libs.androidx.work.runtime.ktx)
     implementation(libs.mpandroidchart)
+    implementation(libs.google.generativeai)
     ksp(libs.androidx.room.compiler)
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.espresso.core)
