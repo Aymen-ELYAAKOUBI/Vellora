@@ -56,19 +56,19 @@ L'application s'articule autour d'une barre de navigation inférieure (`BottomNa
 
 | Onboarding (Étape 1 sur 3) | Création de compte | Connexion |
 | :---: | :---: | :---: |
-| <img src="screenshots/onboarding.jpg" width="220"> | <img src="screenshots/register.jpg" width="220"> | <img src="screenshots/login.jpg" width="220"> |
+| <img src="screenshots/1.jpeg" width="220"> | <img src="screenshots/2.jpeg" width="220"> | <img src="screenshots/3.jpeg" width="220"> |
 
 | Tableau de bord | Ajouter de l'eau | Quantité personnalisée |
 | :---: | :---: | :---: |
-| <img src="screenshots/dashboard.jpg" width="220"> | <img src="screenshots/add_water.jpg" width="220"> | <img src="screenshots/custom_amount.jpg" width="220"> |
+| <img src="screenshots/4.jpeg" width="220"> | <img src="screenshots/5.jpeg" width="220"> | <img src="screenshots/6.jpeg" width="220"> |
 
 | Suivi des objectifs | Assistant Gemini AI | Profil utilisateur |
 | :---: | :---: | :---: |
-| <img src="screenshots/goals.jpg" width="220"> | <img src="screenshots/ai_assistant.jpg" width="220"> | <img src="screenshots/profile.jpg" width="220"> |
+| <img src="screenshots/7.jpeg" width="220"> | <img src="screenshots/8.jpeg" width="220"> | <img src="screenshots/9.jpeg" width="220"> |
 
 | Paramètres (Mode Clair) | Paramètres (Mode Sombre) |
 | :---: | :---: |
-| <img src="screenshots/settings_light.jpg" width="220"> | <img src="screenshots/settings_dark.jpg" width="220"> |
+| <img src="screenshots/10.jpeg" width="220"> | <img src="screenshots/11.jpeg" width="220"> |
 
 ## Technologies
 
