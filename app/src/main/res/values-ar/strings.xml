@@ -63,7 +63,7 @@
     <string name="gemini_advisor_desc">إرشادات عامة حول الترطيب باستخدام ردود محلية ثابتة</string>
     <string name="gemini_input_hint">اسأل عن الترطيب…</string>
     <string name="gemini_ask_button">إرسال</string>
-    <string name="gemini_badge_online">متصل · الذكاء الاصطناعي متاح</string>
+    <string name="gemini_badge_online">دون اتصال · إرشادات محلية</string>
     <string name="gemini_quick_suggestions">اقتراحات سريعة</string>
     <string name="gemini_default_response">مرحبًا! أقدم إرشادات عامة مُعدة مسبقًا حول الترطيب. هذه الردود محلية ولا يتم إنشاؤها بواسطة Gemini.</string>
     <string name="gemini_quick_prompt_1">تمارين رياضية 🏃‍♂️</string>
