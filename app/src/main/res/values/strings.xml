@@ -63,7 +63,7 @@
     <string name="gemini_advisor_desc">Conseils généraux sur la santé et l’hydratation, disponibles hors ligne</string>
     <string name="gemini_input_hint">Posez une question sur l’hydratation…</string>
     <string name="gemini_ask_button">Envoyer</string>
-    <string name="gemini_badge_online">En ligne · IA active</string>
+    <string name="gemini_badge_online">Hors ligne · conseils locaux</string>
     <string name="gemini_quick_suggestions">Suggestions rapides</string>
     <string name="gemini_default_response">Bonjour ! Je propose des conseils généraux préécrits sur l’hydratation. Ces réponses sont hors ligne et ne sont pas générées par Gemini.</string>
     <string name="gemini_quick_prompt_1">Conseil sport 🏃‍♂️</string>
