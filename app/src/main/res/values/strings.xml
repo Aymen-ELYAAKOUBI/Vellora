@@ -59,13 +59,13 @@
     <string name="goal_reached">Objectif atteint</string>
     <string name="goal_not_reached">En cours</string>
     <string name="tips_intro">De petites habitudes régulières peuvent vous aider à mieux penser à boire. Écoutez votre corps et adaptez-vous à votre situation.</string>
-    <string name="gemini_advisor_title">Gemini Hydration AI</string>
-    <string name="gemini_advisor_desc">Votre assistant intelligent pour la santé &amp; l’hydratation</string>
-    <string name="gemini_input_hint">Posez votre question à Gemini…</string>
+    <string name="gemini_advisor_title">Hydration Guide (Offline)</string>
+    <string name="gemini_advisor_desc">Conseils généraux sur la santé et l’hydratation, disponibles hors ligne</string>
+    <string name="gemini_input_hint">Posez une question sur l’hydratation…</string>
     <string name="gemini_ask_button">Envoyer</string>
     <string name="gemini_badge_online">En ligne · IA active</string>
     <string name="gemini_quick_suggestions">Suggestions rapides</string>
-    <string name="gemini_default_response">Bonjour ! Je suis votre assistant intelligent Gemini dédié à l’hydratation. Je suis là pour vous aider à atteindre vos objectifs d’eau, optimiser votre hydratation au sport, par temps chaud ou au travail.</string>
+    <string name="gemini_default_response">Bonjour ! Je propose des conseils généraux préécrits sur l’hydratation. Ces réponses sont hors ligne et ne sont pas générées par Gemini.</string>
     <string name="gemini_quick_prompt_1">Conseil sport 🏃‍♂️</string>
     <string name="gemini_quick_prompt_2">Temps chaud ☀️</string>
     <string name="gemini_quick_prompt_3">Au bureau 💻</string>
