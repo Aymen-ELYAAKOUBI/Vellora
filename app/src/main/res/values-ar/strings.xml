@@ -59,13 +59,13 @@
     <string name="goal_reached">تم تحقيق الهدف</string>
     <string name="goal_not_reached">قيد التقدم</string>
     <string name="tips_intro">قد تساعدك العادات الصغيرة المنتظمة على تذكر شرب الماء. استمع إلى جسمك واحتياجاتك.</string>
-    <string name="gemini_advisor_title">Gemini للترطيب والذكاء الاصطناعي</string>
-    <string name="gemini_advisor_desc">مساعدك الشخصي الذكي لمتابعة الترطيب والصحة</string>
-    <string name="gemini_input_hint">اسأل Gemini أي سؤال عن الترطيب…</string>
+    <string name="gemini_advisor_title">دليل الترطيب (دون اتصال)</string>
+    <string name="gemini_advisor_desc">إرشادات عامة حول الترطيب باستخدام ردود محلية ثابتة</string>
+    <string name="gemini_input_hint">اسأل عن الترطيب…</string>
     <string name="gemini_ask_button">إرسال</string>
     <string name="gemini_badge_online">متصل · الذكاء الاصطناعي متاح</string>
     <string name="gemini_quick_suggestions">اقتراحات سريعة</string>
-    <string name="gemini_default_response">مرحبًا بك! أنا مساعدك الذكي Gemini للترطيب. يسعدني مساعدتك في حساب احتياجك اليومي من الماء، تنظيم أوقات الشرب، ونصائح الترطيب أثناء التمارين والعمل.</string>
+    <string name="gemini_default_response">مرحبًا! أقدم إرشادات عامة مُعدة مسبقًا حول الترطيب. هذه الردود محلية ولا يتم إنشاؤها بواسطة Gemini.</string>
     <string name="gemini_quick_prompt_1">تمارين رياضية 🏃‍♂️</string>
     <string name="gemini_quick_prompt_2">طقس حار ☀️</string>
     <string name="gemini_quick_prompt_3">عمل مكتبي 💻</string>
