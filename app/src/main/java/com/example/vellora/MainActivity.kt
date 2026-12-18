@@ -95,7 +95,7 @@ class MainActivity : AppCompatActivity() {
             try {
                 contentResolver.takePersistableUriPermission(uri, Intent.FLAG_GRANT_READ_URI_PERMISSION)
             } catch (_: Exception) {}
-            activeAiSubmitPrompt?.invoke("Uploaded photo of PC component for diagnosis.")
+            activeAiSubmitPrompt?.invoke("The selected photo has not been analyzed. Please provide general hydration guidance only.")
         }
     }
     private var activeAiSubmitPrompt: ((String) -> Unit)? = null
@@ -1560,9 +1560,9 @@ class MainActivity : AppCompatActivity() {
         return when {
             "photo" in lower || "image" in lower || "upload" in lower -> {
                 when (lang) {
-                    "ar" -> "تم استلام الصورة بنجاح! يبدو أنك تبقي زجاجة/كوب الماء بالقرب منك. هذه عادة ممتازة للحفاظ على الترطيب. استمر في الشرب بانتظام!"
-                    "en" -> "Hydration photo received! Keeping a water bottle or glass visible near you is a great habit to stay hydrated throughout the day. Keep up the good routine!"
-                    else -> "Photo d'hydratation reçue ! Garder une bouteille d'eau à portée de vue est une excellente habitude pour maintenir une bonne hydratation au quotidien. Continuez ainsi !"
+                    "ar" -> "لم يتم تحليل الصورة؛ هذه النسخة لا تدعم تحليل الصور بعد. يمكنني تقديم إرشادات عامة للترطيب فقط."
+                    "en" -> "The photo was not analyzed. Image analysis is not implemented in this version; I can only provide general hydration guidance."
+                    else -> "La photo n’a pas été analysée. L’analyse d’images n’est pas encore implémentée dans cette version ; je peux uniquement fournir des conseils généraux sur l’hydratation."
                 }
             }
             "sport" in lower || "exercice" in lower || "workout" in lower || "gym" in lower || "muscu" in lower || "course" in lower || "running" in lower || "رياضة" in lower || "تمرين" in lower -> {
@@ -1588,9 +1588,9 @@ class MainActivity : AppCompatActivity() {
             }
             else -> {
                 when (lang) {
-                    "ar" -> "إجابة Gemini للترطيب:\nالحفاظ على ترطيب الجسم بانتظام هو المفتاح لتحسين الطاقة والصحة العامة. ابدأ صباحك بكوب ماء، واجعل الماء رفيقك طوال اليوم. يمكنك سؤالي عن التمارين، الطقس الحار، أو هدفك اليومي!"
-                    "en" -> "Gemini Hydration Response:\nConsistent hydration throughout the day is essential for steady energy, healthy metabolism, and mental clarity. Drink a glass upon waking and keep sipping regularly. Feel free to ask about workout hydration or daily targets!"
-                    else -> "Réponse de Gemini Hydratation :\nUne hydratation régulière et continue tout au long de la journée est la clé pour maintenir un bon niveau d'énergie, une belle peau et une digestion optimale. Commencez dès le réveil par un grand verre d'eau."
+                    "ar" -> "إرشادات ترطيب عامة (ردود محلية ثابتة، وليست Gemini):\nالحفاظ على الترطيب بانتظام مفيد. ابدأ بكوب ماء صباحاً، واضبط الكمية حسب نشاطك واحتياجاتك."
+                    "en" -> "Offline hydration guidance (prewritten response; not Gemini):\nDrink regularly according to your thirst, activity, and individual needs. This response is a local template, not an AI-generated answer."
+                    else -> "Conseil d’hydratation hors ligne (réponse préécrite, pas Gemini) :\nBuvez régulièrement selon votre soif, votre activité et vos besoins personnels. Ce texte est un modèle local, pas une réponse générée par une IA."
                 }
             }
         }
